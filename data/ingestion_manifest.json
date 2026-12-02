@@ -1,0 +1,19 @@
+{
+  "pdf_count": 35,
+  "qdrant_path": "/kaggle/working/qdrant_odisha",
+  "chunk_parse_seconds": 3426.12,
+  "collections": {
+    "odisha_fixed": {
+      "chunks": 749,
+      "embed_seconds": 44.72
+    },
+    "odisha_heading": {
+      "chunks": 2887,
+      "embed_seconds": 66.15
+    },
+    "odisha_contextual": {
+      "chunks": 2887,
+      "embed_seconds": 74.58
+    }
+  }
+}
